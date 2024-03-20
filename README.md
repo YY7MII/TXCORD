@@ -12,6 +12,7 @@ i dont know how to use these lol 👇 *edit: i think i know now*<br>
 - [ ] Multiple Minecraft servers
 - [ ] IP blacklist and whitelist
 - [ ] integrated discord bot *with auto updated status*
+<!-- more stuff to add-->
 
 # Authcode generator
 i made one [here](https://thexgamelord.uk.to/txcord)
