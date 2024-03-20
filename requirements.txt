@@ -4,3 +4,4 @@ configparser
 datetime
 colorama
 netifaces
+urllib3==1.26.6
